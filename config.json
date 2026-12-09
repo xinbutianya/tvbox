@@ -70,7 +70,7 @@
     {
       "name": "IPTV",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/xinbutianya/tvbox@main/iptv.m3u"
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/iptv.m3u"
     }
   ],
   "parses": [],
