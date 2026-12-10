@@ -48,6 +48,16 @@
  ],
  "lives": [
   {
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/chunwan.m3u",
+   "name": "历届春晚",
+   "type": 0
+  },
+  {
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/xiqu-chunwan.m3u",
+   "name": "戏曲春晚",
+   "type": 0
+  },
+  {
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/iptv.m3u",
    "name": "IPTV",
    "type": 0
