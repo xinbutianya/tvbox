@@ -3,7 +3,7 @@
     {
       "key": "ffzy",
       "name": "非凡资源",
-      "type": 1,
+      "type": 3,
       "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
@@ -12,7 +12,7 @@
     {
       "key": "zy360",
       "name": "360资源",
-      "type": 1,
+      "type": 3,
       "api": "https://360zy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
@@ -21,7 +21,7 @@
     {
       "key": "wujin",
       "name": "无极资源",
-      "type": 1,
+      "type": 3,
       "api": "https://api.wujinapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
@@ -30,7 +30,7 @@
     {
       "key": "hhzy",
       "name": "豪华资源",
-      "type": 1,
+      "type": 3,
       "api": "https://hhzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
@@ -39,7 +39,7 @@
     {
       "key": "hongniu",
       "name": "红牛资源",
-      "type": 1,
+      "type": 3,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
