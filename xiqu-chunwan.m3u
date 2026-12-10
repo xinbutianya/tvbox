@@ -1,0 +1,35 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="2011年戏曲春晚 1/4" group-title="戏曲春晚",2011年戏曲春晚 1/4
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/c3527cb9e07b4a1baf27e78944c4247a/450.m3u8
+#EXTINF:-1 tvg-name="2011年戏曲春晚 2/4" group-title="戏曲春晚",2011年戏曲春晚 2/4
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/2c386742edb64800c6ab91846ef13c81/450.m3u8
+#EXTINF:-1 tvg-name="2011年戏曲春晚 3/4" group-title="戏曲春晚",2011年戏曲春晚 3/4
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/1a641741b844467b147ffbade88c6e81/450.m3u8
+#EXTINF:-1 tvg-name="2011年戏曲春晚 4/4" group-title="戏曲春晚",2011年戏曲春晚 4/4
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/7da7e2d090554df39d240289840db12c/450.m3u8
+#EXTINF:-1 tvg-name="2012年戏曲春晚 1/5" group-title="戏曲春晚",2012年戏曲春晚 1/5
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/5ce05ac35c424e07a9d62dfe17026e92/450.m3u8
+#EXTINF:-1 tvg-name="2012年戏曲春晚 2/5" group-title="戏曲春晚",2012年戏曲春晚 2/5
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/0f938c0193a24684bf96bb58bad5024e/450.m3u8
+#EXTINF:-1 tvg-name="2012年戏曲春晚 3/5" group-title="戏曲春晚",2012年戏曲春晚 3/5
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/5a06d1d484c649a68c31c2d42e37d1b4/450.m3u8
+#EXTINF:-1 tvg-name="2012年戏曲春晚 4/5" group-title="戏曲春晚",2012年戏曲春晚 4/5
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/8c63a3dc21c24ada84e3921f02e0a877/450.m3u8
+#EXTINF:-1 tvg-name="2012年戏曲春晚 5/5" group-title="戏曲春晚",2012年戏曲春晚 5/5
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/d400a0eaefd24a87922afe37479856f6/450.m3u8
+#EXTINF:-1 tvg-name="2015年戏曲春晚 上" group-title="戏曲春晚",2015年戏曲春晚 上
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/58f90919c8db40359833e7624540bd7d/450.m3u8
+#EXTINF:-1 tvg-name="2015年戏曲春晚 下" group-title="戏曲春晚",2015年戏曲春晚 下
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/883e65457d7a4a89a9d0723770c203c4/450.m3u8
+#EXTINF:-1 tvg-name="2017年戏曲春晚 上" group-title="戏曲春晚",2017年戏曲春晚 上
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/114c7210a5ce4744990a6e375b2c3f24/450.m3u8
+#EXTINF:-1 tvg-name="2017年戏曲春晚 下" group-title="戏曲春晚",2017年戏曲春晚 下
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/96ddb05a43494a7d8bb3c701cf2bf6d4/450.m3u8
+#EXTINF:-1 tvg-name="2018年戏曲春晚 上" group-title="戏曲春晚",2018年戏曲春晚 上
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/ad880d6bc2444a548c9433b8de530a0f/450.m3u8
+#EXTINF:-1 tvg-name="2018年戏曲春晚 下" group-title="戏曲春晚",2018年戏曲春晚 下
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/bdf85623f82b49b7946c7bcefbc95487/450.m3u8
+#EXTINF:-1 tvg-name="2019年戏曲春晚 上" group-title="戏曲春晚",2019年戏曲春晚 上
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/919c262980044e81839e5f3a9896f74f/450.m3u8
+#EXTINF:-1 tvg-name="2019年戏曲春晚 下" group-title="戏曲春晚",2019年戏曲春晚 下
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/cba7a62923ca428882997ef61767d6a9/450.m3u8
