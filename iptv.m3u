@@ -585,7 +585,9 @@ http://192.168.3.241:12123/rtp/239.253.94.54:6583
 http://192.168.3.241:12123/rtp/239.253.94.45:6574
 #EXTINF:-1 tvg-name="欢笑剧场4K" group-title="专业频道",欢笑剧场4K
 http://192.168.3.241:12123/rtp/239.253.94.44:6573
-#EXTINF:-1 tvg-name="齐天乐晚会(1987 西游剧组) 高清480P" group-title="历届春晚",齐天乐晚会(1987 西游剧组) 高清480P
+#EXTINF:-1 tvg-name="齐天乐晚会(1987 西游剧组) 1080P" group-title="历届春晚",齐天乐晚会(1987 西游剧组) 1080P
+https://gh-proxy.com/https://github.com/xinbutianya/tv-hd/releases/download/v1/qitianle-1987-1080p.mp4
+#EXTINF:-1 tvg-name="齐天乐晚会(1987 西游剧组) 480P 备用" group-title="历届春晚",齐天乐晚会(1987 西游剧组) 480P 备用
 https://gh-proxy.com/https://github.com/xinbutianya/tv-hd/releases/download/v1/qitianle-1987-480p.mp4
 #EXTINF:-1 tvg-name="1983年春晚" group-title="历届春晚",1983年春晚
 https://alimov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5MTRfNDAzMDAxOTlfNjYyNzMxNjcwMjBfMF8z_b_Beb3bda599f76c60c463c433ca7460153.mp4
