@@ -10,13 +10,13 @@
 
 | 用途 | 地址 |
 | --- | --- |
-| 电视点播配置（11 站） | `https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/config.json` |
+| 电视点播配置（10 站） | `https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/config.json` |
 | 桌面点播配置（11 站） | `https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/config-pc.json` |
 | 直播源（360 台 6 分组） | `https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/iptv.m3u` |
 
 ---
 
-## 二、点播源（电视端 config.json，11 站）
+## 二、点播源（电视端 config.json，10 站）
 
 | 名称 | 类型 | 接口 | 老片实测（12 部八九十年代片） |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@
 | 速播资源 | type=1 苹果CMS | https://subocj.com/api.php/provide/vod | 5 / 12 |
 | 闪电资源 | type=1 苹果CMS | https://sdzyapi.com/api.php/provide/vod | 0 / 12 |
 | 最大资源 | type=1 苹果CMS | https://api.zuidapi.com/api.php/provide/vod | 0 / 12 |
-| 盘搜·网盘 | type=3 csp_PanSou（需 spider.jar） | 免登录网盘分享搜索，默认聚合 so.252035.xyz | 补充型 |
+
 
 > 老片实测样本：《牧马人》《渴望》《我爱我家》《便衣警察》《编辑部的故事》《围城》《上海滩》《霍元甲》《城南旧事》《芙蓉镇》《三国演义》《西游记》。十站合并后 12 部全部可搜到。
 > 已剔除实测搜不到的站（电影天堂、豆瓣、西瓜、黑木耳、魔爪、如意、无极、豪华——多数接口已失效或搜索返回空）。
@@ -64,13 +64,13 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| config.json | 电视/手机端点播+直播配置（11 站） |
+| config.json | 电视/手机端点播+直播配置（10 站） |
 | config-pc.json | 桌面版配置（5 站 type=3，供参考） |
 | iptv.m3u | 直播源总表，360 台 6 分组 |
 | chunwan.m3u | 历届春晚 48 条 |
 | xiqu-chunwan.m3u | 戏曲春晚 17 条 |
 | 666.jar | 加固 jar，arm64/x86_64 专用，小米电视（armv7）用不了 |
-| spider.jar | catvod 标准未加固 spider，含 PanSou/PanWebShare/PanAli 等网盘类，type=3 站点依赖它 |
+| spider.jar | 备用：catvod 标准未加固 spider（含 PanSou/PanWebShare/PanAli）。网盘分享需登录才能取直链，实测搜得到播不了，已从 config 撤下 |
 
 ---
 
