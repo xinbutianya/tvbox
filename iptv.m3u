@@ -585,6 +585,8 @@ http://192.168.3.241:12123/rtp/239.253.94.54:6583
 http://192.168.3.241:12123/rtp/239.253.94.45:6574
 #EXTINF:-1 tvg-name="欢笑剧场4K" group-title="专业频道",欢笑剧场4K
 http://192.168.3.241:12123/rtp/239.253.94.44:6573
+#EXTINF:-1 tvg-name="齐天乐晚会(1987 西游剧组)" group-title="历届春晚",齐天乐晚会(1987 西游剧组)
+https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/91adcb8de93448c6b51b6c47bb0ff8d7/450.m3u8
 #EXTINF:-1 tvg-name="1983年春晚" group-title="历届春晚",1983年春晚
 https://alimov2.a.kwimgs.com/upic/2022/01/31/15/BMjAyMjAxMzExNTU5MTRfNDAzMDAxOTlfNjYyNzMxNjcwMjBfMF8z_b_Beb3bda599f76c60c463c433ca7460153.mp4
 #EXTINF:-1 tvg-name="1984年春晚" group-title="历届春晚",1984年春晚
@@ -715,5 +717,3 @@ https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/bdf85623f82b49b7946c7b
 https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/919c262980044e81839e5f3a9896f74f/450.m3u8
 #EXTINF:-1 tvg-name="2019年戏曲春晚 下" group-title="戏曲春晚",2019年戏曲春晚 下
 https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/cba7a62923ca428882997ef61767d6a9/450.m3u8
-#EXTINF:-1 tvg-name="西游记·齐天乐晚会(1987)" group-title="晚会专题",西游记·齐天乐晚会(1987)
-https://hls.cntv.lxdns.com/asp/hls/450/0303000a/3/default/91adcb8de93448c6b51b6c47bb0ff8d7/450.m3u8
