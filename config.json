@@ -1,5 +1,4 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/spider.jar;md5;1e968489b9ec3fe32f68dcabf95581bb",
   "sites": [
     {
       "key": "ffzy",
@@ -90,15 +89,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "pansou",
-      "name": "盘搜·网盘",
-      "type": 3,
-      "api": "csp_PanSou",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
     }
   ],
   "lives": [
