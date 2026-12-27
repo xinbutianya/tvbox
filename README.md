@@ -12,7 +12,7 @@
 | --- | --- |
 | 电视点播配置（7 站） | `https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/config.json` |
 | 桌面点播配置（11 站） | `https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/config-pc.json` |
-| 直播源（359 台 6 分组） | `https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/iptv.m3u` |
+| 直播源（360 台 6 分组） | `https://gh-proxy.com/https://raw.githubusercontent.com/xinbutianya/tvbox/main/iptv.m3u` |
 
 ---
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 四、直播源（iptv.m3u，359 台）
+## 四、直播源（iptv.m3u，360 台）
 
 | 分组 | 数量 |
 | --- | --- |
@@ -45,7 +45,7 @@
 | 卫视 | 48 |
 | 地方台 | 138 |
 | 专业频道 | 79 |
-| 历届春晚 | 49（齐天乐晚会 1987 西游剧组 + 1983–2026） |
+| 历届春晚 | 50（齐天乐晚会 1987 西游剧组 1080P + 480P 备用 + 1983–2026） |
 | 戏曲春晚 | 17（2011/2012/2015/2017/2018/2019） |
 
 单独拆分的两个列表：
@@ -61,7 +61,7 @@
 | --- | --- |
 | config.json | 电视/手机端点播+直播配置（7 站） |
 | config-pc.json | 桌面版配置（5 站 type=3，供参考） |
-| iptv.m3u | 直播源总表，359 台 6 分组 |
+| iptv.m3u | 直播源总表，360 台 6 分组 |
 | chunwan.m3u | 历届春晚 48 条 |
 | xiqu-chunwan.m3u | 戏曲春晚 17 条 |
 | 666.jar | csp 站点依赖的 spider 包 |
